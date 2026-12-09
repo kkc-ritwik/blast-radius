@@ -11,7 +11,7 @@ export const AUTHOR = {
   links: {
     github: 'https://github.com/kkc-ritwik',
     linkedin: 'https://www.linkedin.com/in/kkc-ritwik/',
-    portfolio: '',
+    portfolio: 'https://ritwikrajportfolio.netlify.app/',
     source: 'https://github.com/kkc-ritwik/blast-radius',
     email: '',
   },
